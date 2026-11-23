@@ -22,7 +22,7 @@ Otherwise add the `maven` line to the `repositories` block of your module's
 
 ```kotlin
 dependencies {
-    implementation("io.fingerly:fingerly:0.4.0")
+    implementation("io.fingerly:fingerly:0.5.0")
 }
 ```
 
@@ -40,8 +40,8 @@ package visibility it declares. Add it only if your app can:
 
 ```kotlin
 dependencies {
-    implementation("io.fingerly:fingerly:0.4.0")
-    implementation("io.fingerly:fingerly-app-checks:0.4.0")
+    implementation("io.fingerly:fingerly:0.5.0")
+    implementation("io.fingerly:fingerly-app-checks:0.5.0")
 }
 ```
 
@@ -67,8 +67,8 @@ Integrity verdicts to your Fingerly events, add the provider and pass it to
 
 ```kotlin
 dependencies {
-    implementation("io.fingerly:fingerly:0.4.0")
-    implementation("io.fingerly:fingerly-play-integrity:0.4.0")
+    implementation("io.fingerly:fingerly:0.5.0")
+    implementation("io.fingerly:fingerly-play-integrity:0.5.0")
 }
 ```
 
@@ -96,7 +96,7 @@ What this SDK collects, for your app's Data safety form. Every purpose is
 | Data type | Collected | What it is |
 |---|---|---|
 | Location: Approximate location | Yes | Coarse location derived from the IP address on the server |
-| Device or other IDs | Yes | A random install ID, the key attestation certificate chain and, only with `fingerly-play-integrity`, a Play Integrity token |
+| Device or other IDs | Yes | A random install ID, a SHA-256 digest of `ANDROID_ID` keyed by your app's signing certificate, the key attestation certificate chain and, only with `fingerly-play-integrity`, a Play Integrity token |
 | App activity: App interactions | Yes | Launch count, install age |
 | App activity: Installed apps | Only with `fingerly-app-checks` | Three yes/no values: a root manager, a hooking-framework manager, an app cloner is installed |
 | App info and performance: Diagnostics | Yes | Device model and OS build, hardware class, display, battery, free-storage share, network transport, VPN and proxy, whether any accessibility service is on (yes or no), boot and mount state, hashes of library and thread names |
