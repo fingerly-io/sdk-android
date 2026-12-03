@@ -22,7 +22,7 @@ Otherwise add the `maven` line to the `repositories` block of your module's
 
 ```kotlin
 dependencies {
-    implementation("io.fingerly:fingerly:0.5.0")
+    implementation("io.fingerly:fingerly:0.5.1")
 }
 ```
 
@@ -40,8 +40,8 @@ package visibility it declares. Add it only if your app can:
 
 ```kotlin
 dependencies {
-    implementation("io.fingerly:fingerly:0.5.0")
-    implementation("io.fingerly:fingerly-app-checks:0.5.0")
+    implementation("io.fingerly:fingerly:0.5.1")
+    implementation("io.fingerly:fingerly-app-checks:0.5.1")
 }
 ```
 
@@ -67,8 +67,8 @@ Integrity verdicts to your Fingerly events, add the provider and pass it to
 
 ```kotlin
 dependencies {
-    implementation("io.fingerly:fingerly:0.5.0")
-    implementation("io.fingerly:fingerly-play-integrity:0.5.0")
+    implementation("io.fingerly:fingerly:0.5.1")
+    implementation("io.fingerly:fingerly-play-integrity:0.5.1")
 }
 ```
 
